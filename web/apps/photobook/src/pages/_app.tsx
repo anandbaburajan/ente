@@ -93,14 +93,18 @@ export default function App({ Component, pageProps }: AppProps) {
                 )}
             </CustomHead>
             <CssBaseline enableColorScheme />
-            <CurrencyProvider>
-                <BookProvider>
-                    <PhotoImportProvider>
-                        <Component {...pageProps} />
-                        <PhotoImportControls />
-                    </PhotoImportProvider>
-                </BookProvider>
-            </CurrencyProvider>
+            {pathname === "/cover" || pathname === "/cover/softcover" ? (
+                <Component {...pageProps} />
+            ) : (
+                <CurrencyProvider>
+                    <BookProvider>
+                        <PhotoImportProvider>
+                            <Component {...pageProps} />
+                            <PhotoImportControls />
+                        </PhotoImportProvider>
+                    </BookProvider>
+                </CurrencyProvider>
+            )}
         </ThemeProvider>
     );
 }

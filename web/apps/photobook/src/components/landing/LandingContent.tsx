@@ -1,3 +1,4 @@
+import ClosedPhotobook from "@/components/ClosedPhotobook";
 import { useCurrency } from "@/context/currency";
 import {
     getVariantPreview,
@@ -215,21 +216,13 @@ export default function LandingContent() {
                 <div className="wrap">
                     <h2>Pricing</h2>
                     <div className="offer green-bg">
-                        <div className="vis pricing-cover" aria-hidden="true">
-                            <div className="pricing-book">
-                                <div className="pricing-book-back" />
-                                <div className="pricing-book-pages" />
-                                <div className="pricing-book-spine">
-                                    <span>Himalaya Hike &apos;26</span>
-                                </div>
-                                <div className="pricing-book-front">
-                                    <img
-                                        src="/landing/img/pricing/summit-family.avif"
-                                        alt=""
-                                        loading="lazy"
-                                    />
-                                </div>
-                            </div>
+                        <div className="vis" aria-hidden="true">
+                            <ClosedPhotobook
+                                src="/landing/img/pricing/summit-family.avif"
+                                alt=""
+                                spineTitle="Himalaya Hike '26"
+                                loading="lazy"
+                            />
                         </div>
                         <div className="odet">
                             <p className="price">
