@@ -62,6 +62,11 @@ export default function PhotobookIllustration({
                                 "perspective(600vmin) rotateY(3deg) rotateX(47deg) rotateZ(-28deg)",
                             "--page-depth-scale": 3.2,
                             "--sheet-thickness": "10%",
+                            "--front-cover-edge": softcover
+                                ? undefined
+                                : "linear-gradient(#20a540, #128934)",
+                            "--bottom-page-brightness": 0.62,
+                            "--bottom-page-line": "#a69f95",
                             "--page-bottom-shadow":
                                 "inset 0 -12px 10px -3px rgb(35 31 26 / 32%)",
                         }}
